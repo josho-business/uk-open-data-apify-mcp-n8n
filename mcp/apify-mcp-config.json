@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "apify-uk-open-data": {
+      "url": "https://mcp.apify.com?tools=joshopro/uk-planning-constraints-s106,joshopro/uk-public-tenders-intelligence,joshopro/london-planning-datahub-leads,joshopro/uk-food-hygiene-failure-leads,joshopro/uk-land-registry-price-paid-comps",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "name": "UK Planning Constraints & S106 Site Triage (Apify)",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0 8 * * 1"
+            }
+          ]
+        }
+      },
+      "id": "trigger-uk-planning-constraints-s106",
+      "name": "Schedule Trigger",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        240,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/joshopro~uk-planning-constraints-s106/run-sync-get-dataset-items",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "token",
+              "value": "={{ $env.APIFY_TOKEN }}"
+            }
+          ]
+        },
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"mode\": \"site_check\",\n  \"postcodes\": [\n    \"BS8 3HG\"\n  ],\n  \"radiusMetres\": 250,\n  \"includeLandRegistryComps\": true,\n  \"pricePaidDataSource\": \"auto\",\n  \"maxFeaturesPerLayer\": 10,\n  \"maxResults\": 10\n}",
+        "options": {
+          "timeout": 120000
+        }
+      },
+      "id": "apify-uk-planning-constraints-s106",
+      "name": "Run uk-planning-constraints-s106",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        480,
+        300
+      ],
+      "notes": "Returns planning riskScore (0-100), listed/conservation/Article 4/flood/TPO counts, LPA entity, and HMLR median comps."
+    },
+    {
+      "parameters": {
+        "jsCode": "const items = $input.all().map(i => i.json);\nreturn items.map(row => ({ json: row }));"
+      },
+      "id": "normalize-uk-planning-constraints-s106",
+      "name": "Pass Rows Downstream",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        720,
+        300
+      ],
+      "notes": "Connect this node to Google Sheets, HubSpot, Airtable, Clay, or Slack."
+    }
+  ],
+  "connections": {
+    "Schedule Trigger": {
+      "main": [
+        [
+          {
+            "node": "Run uk-planning-constraints-s106",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Run uk-planning-constraints-s106": {
+      "main": [
+        [
+          {
+            "node": "Pass Rows Downstream",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": false,
+    "apifyStoreUrl": "https://apify.com/joshopro/uk-planning-constraints-s106",
+    "attribution": "OGL v3.0 UK public sector data"
+  }
+}

@@ -1,0 +1,464 @@
+[
+  {
+    "mode": "s106_bulk",
+    "queryRef": "DOV-17-01530-da",
+    "latitude": null,
+    "longitude": null,
+    "radiusMetres": null,
+    "localAuthority": "Dover District Council",
+    "organisationEntity": 111,
+    "riskScore": null,
+    "riskTier": null,
+    "riskDrivers": [],
+    "riskFlags": null,
+    "layerCounts": {
+      "contributions": 9,
+      "transactions": 0
+    },
+    "listedBuildings": [],
+    "conservationAreas": [],
+    "article4Directions": [],
+    "treePreservationOrders": [],
+    "floodRiskZones": [],
+    "brownfieldMatches": [],
+    "pricePaidSummary": null,
+    "pricePaidComps": [],
+    "agreement": {
+      "entity": 4600609,
+      "reference": "DOV-17-01530-da",
+      "planningApplication": "DOV-17-01530",
+      "agreementType": "section-106",
+      "startDate": "2019-04-30",
+      "entryDate": "2020-08-15",
+      "documentUrl": "https://publicaccess.dover.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=ZZZZQ6FZMS383"
+    },
+    "contributions": [
+      {
+        "reference": "DOV-17-01530-da-con-1",
+        "purpose": "affordable-housing",
+        "units": 10,
+        "amountGbp": null,
+        "entryDate": "2020-08-15"
+      },
+      {
+        "reference": "DOV-17-01530-da-con-2",
+        "purpose": "community-facilities",
+        "units": null,
+        "amountGbp": 1615.0,
+        "entryDate": "2020-08-15"
+      },
+      {
+        "reference": "DOV-17-01530-da-con-3",
+        "purpose": "community-facilities",
+        "units": null,
+        "amountGbp": 3025.0,
+        "entryDate": "2020-08-15"
+      },
+      {
+        "reference": "DOV-17-01530-da-con-4",
+        "purpose": "health",
+        "units": null,
+        "amountGbp": 14276.0,
+        "entryDate": "2020-08-15"
+      },
+      {
+        "reference": "DOV-17-01530-da-con-5",
+        "purpose": "open-space-and-leisure",
+        "units": null,
+        "amountGbp": 70000.0,
+        "entryDate": "2020-08-15"
+      },
+      {
+        "reference": "DOV-17-01530-da-con-6",
+        "purpose": "education",
+        "units": null,
+        "amountGbp": 164538.0,
+        "entryDate": "2020-08-15"
+      },
+      {
+        "reference": "DOV-17-01530-da-con-7",
+        "purpose": "education",
+        "units": null,
+        "amountGbp": 203695.0,
+        "entryDate": "2020-08-15"
+      },
+      {
+        "reference": "DOV-17-01530-da-con-8",
+        "purpose": "community-facilities",
+        "units": null,
+        "amountGbp": 4804.0,
+        "entryDate": "2020-08-15"
+      },
+      {
+        "reference": "DOV-17-01530-da-con-9",
+        "purpose": "other",
+        "units": null,
+        "amountGbp": 2897.0,
+        "entryDate": "2020-08-15"
+      }
+    ],
+    "transactions": [],
+    "financialSummary": {
+      "agreedAmountGbp": 464850.0,
+      "securedGbp": 0.0,
+      "receivedGbp": 0.0,
+      "allocatedGbp": 0.0,
+      "spentGbp": 0.0,
+      "transferredGbp": 0.0,
+      "returnedGbp": 0.0,
+      "outstandingGbp": 464850.0,
+      "unspentReceivedGbp": 0.0,
+      "affordableHousingUnits": 10,
+      "unmatchedTransactionCount": 308,
+      "purposesBreakdown": {
+        "community-facilities": 9444.0,
+        "health": 14276.0,
+        "open-space-and-leisure": 70000.0,
+        "education": 368233.0,
+        "other": 2897.0
+      },
+      "totalRecordedAmountGbp": 464850.0
+    },
+    "totalRecordedAmountGbp": 464850.0,
+    "attribution": "Contains public sector information licensed under the Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Price Paid Data: Contains HM Land Registry data (c) Crown copyright and database right 2026."
+  },
+  {
+    "mode": "s106_bulk",
+    "queryRef": "DOV-18-00125-da",
+    "latitude": null,
+    "longitude": null,
+    "radiusMetres": null,
+    "localAuthority": "Dover District Council",
+    "organisationEntity": 111,
+    "riskScore": null,
+    "riskTier": null,
+    "riskDrivers": [],
+    "riskFlags": null,
+    "layerCounts": {
+      "contributions": 4,
+      "transactions": 0
+    },
+    "listedBuildings": [],
+    "conservationAreas": [],
+    "article4Directions": [],
+    "treePreservationOrders": [],
+    "floodRiskZones": [],
+    "brownfieldMatches": [],
+    "pricePaidSummary": null,
+    "pricePaidComps": [],
+    "agreement": {
+      "entity": 4600610,
+      "reference": "DOV-18-00125-da",
+      "planningApplication": "DOV-18-00125",
+      "agreementType": "section-106",
+      "startDate": "2019-05-15",
+      "entryDate": "2020-08-15",
+      "documentUrl": "https://publicaccess.dover.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=ZZZZQ6FZMS104"
+    },
+    "contributions": [
+      {
+        "reference": "DOV-18-00125-da-con-1",
+        "purpose": "open-space-and-leisure",
+        "units": null,
+        "amountGbp": null,
+        "entryDate": "2020-08-15"
+      },
+      {
+        "reference": "DOV-18-00125-da-con-2",
+        "purpose": "affordable-housing",
+        "units": null,
+        "amountGbp": null,
+        "entryDate": "2020-08-15"
+      },
+      {
+        "reference": "DOV-18-00125-da-con-3",
+        "purpose": "community-facilities",
+        "units": null,
+        "amountGbp": null,
+        "entryDate": "2020-08-15"
+      },
+      {
+        "reference": "DOV-18-00125-da-con-4",
+        "purpose": "other",
+        "units": null,
+        "amountGbp": null,
+        "entryDate": "2020-08-15"
+      }
+    ],
+    "transactions": [],
+    "financialSummary": {
+      "agreedAmountGbp": 0.0,
+      "securedGbp": 0.0,
+      "receivedGbp": 0.0,
+      "allocatedGbp": 0.0,
+      "spentGbp": 0.0,
+      "transferredGbp": 0.0,
+      "returnedGbp": 0.0,
+      "outstandingGbp": 0.0,
+      "unspentReceivedGbp": 0.0,
+      "affordableHousingUnits": 0,
+      "unmatchedTransactionCount": 308,
+      "purposesBreakdown": {},
+      "totalRecordedAmountGbp": 0.0
+    },
+    "totalRecordedAmountGbp": 0.0,
+    "attribution": "Contains public sector information licensed under the Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Price Paid Data: Contains HM Land Registry data (c) Crown copyright and database right 2026."
+  },
+  {
+    "mode": "s106_bulk",
+    "queryRef": "DOV-17-01345-da",
+    "latitude": null,
+    "longitude": null,
+    "radiusMetres": null,
+    "localAuthority": "Dover District Council",
+    "organisationEntity": 111,
+    "riskScore": null,
+    "riskTier": null,
+    "riskDrivers": [],
+    "riskFlags": null,
+    "layerCounts": {
+      "contributions": 7,
+      "transactions": 0
+    },
+    "listedBuildings": [],
+    "conservationAreas": [],
+    "article4Directions": [],
+    "treePreservationOrders": [],
+    "floodRiskZones": [],
+    "brownfieldMatches": [],
+    "pricePaidSummary": null,
+    "pricePaidComps": [],
+    "agreement": {
+      "entity": 4600611,
+      "reference": "DOV-17-01345-da",
+      "planningApplication": "DOV-17-01345",
+      "agreementType": "section-106",
+      "startDate": "2019-06-17",
+      "entryDate": "2020-08-15",
+      "documentUrl": "https://publicaccess.dover.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=ZZZZQ6FZMS727"
+    },
+    "contributions": [
+      {
+        "reference": "DOV-17-01345-da-con-1",
+        "purpose": "affordable-housing",
+        "units": 14,
+        "amountGbp": null,
+        "entryDate": "2020-08-15"
+      },
+      {
+        "reference": "DOV-17-01345-da-con-2",
+        "purpose": "land",
+        "units": null,
+        "amountGbp": null,
+        "entryDate": "2020-08-15"
+      },
+      {
+        "reference": "DOV-17-01345-da-con-3",
+        "purpose": "health",
+        "units": null,
+        "amountGbp": 38845.0,
+        "entryDate": "2020-08-15"
+      },
+      {
+        "reference": "DOV-17-01345-da-con-4",
+        "purpose": "other",
+        "units": null,
+        "amountGbp": null,
+        "entryDate": "2020-08-15"
+      },
+      {
+        "reference": "DOV-17-01345-da-con-5",
+        "purpose": "education",
+        "units": null,
+        "amountGbp": 159552.0,
+        "entryDate": "2020-08-15"
+      },
+      {
+        "reference": "DOV-17-01345-da-con-6",
+        "purpose": "education",
+        "units": null,
+        "amountGbp": 197520.0,
+        "entryDate": "2020-08-15"
+      },
+      {
+        "reference": "DOV-17-01345-da-con-7",
+        "purpose": "community-facilities",
+        "units": null,
+        "amountGbp": 2304.96,
+        "entryDate": "2020-08-15"
+      }
+    ],
+    "transactions": [],
+    "financialSummary": {
+      "agreedAmountGbp": 398221.96,
+      "securedGbp": 0.0,
+      "receivedGbp": 0.0,
+      "allocatedGbp": 0.0,
+      "spentGbp": 0.0,
+      "transferredGbp": 0.0,
+      "returnedGbp": 0.0,
+      "outstandingGbp": 398221.96,
+      "unspentReceivedGbp": 0.0,
+      "affordableHousingUnits": 14,
+      "unmatchedTransactionCount": 308,
+      "purposesBreakdown": {
+        "health": 38845.0,
+        "education": 357072.0,
+        "community-facilities": 2304.96
+      },
+      "totalRecordedAmountGbp": 398221.96
+    },
+    "totalRecordedAmountGbp": 398221.96,
+    "attribution": "Contains public sector information licensed under the Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Price Paid Data: Contains HM Land Registry data (c) Crown copyright and database right 2026."
+  },
+  {
+    "mode": "s106_bulk",
+    "queryRef": "DOV-18-01322-da",
+    "latitude": null,
+    "longitude": null,
+    "radiusMetres": null,
+    "localAuthority": "Dover District Council",
+    "organisationEntity": 111,
+    "riskScore": null,
+    "riskTier": null,
+    "riskDrivers": [],
+    "riskFlags": null,
+    "layerCounts": {
+      "contributions": 3,
+      "transactions": 0
+    },
+    "listedBuildings": [],
+    "conservationAreas": [],
+    "article4Directions": [],
+    "treePreservationOrders": [],
+    "floodRiskZones": [],
+    "brownfieldMatches": [],
+    "pricePaidSummary": null,
+    "pricePaidComps": [],
+    "agreement": {
+      "entity": 4600612,
+      "reference": "DOV-18-01322-da",
+      "planningApplication": "DOV-18-01322",
+      "agreementType": "section-106",
+      "startDate": "2019-07-09",
+      "entryDate": "2020-08-15",
+      "documentUrl": "https://publicaccess.dover.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=ZZZZQ3FZMS818"
+    },
+    "contributions": [
+      {
+        "reference": "DOV-18-01322-da-con-1",
+        "purpose": "community-facilities",
+        "units": null,
+        "amountGbp": 2209.0,
+        "entryDate": "2020-08-15"
+      },
+      {
+        "reference": "DOV-18-01322-da-con-2",
+        "purpose": "open-space-and-leisure",
+        "units": null,
+        "amountGbp": 35728.0,
+        "entryDate": "2020-08-15"
+      },
+      {
+        "reference": "DOV-18-01322-da-con-3",
+        "purpose": "other",
+        "units": null,
+        "amountGbp": 1577.0,
+        "entryDate": "2020-08-15"
+      }
+    ],
+    "transactions": [],
+    "financialSummary": {
+      "agreedAmountGbp": 39514.0,
+      "securedGbp": 0.0,
+      "receivedGbp": 0.0,
+      "allocatedGbp": 0.0,
+      "spentGbp": 0.0,
+      "transferredGbp": 0.0,
+      "returnedGbp": 0.0,
+      "outstandingGbp": 39514.0,
+      "unspentReceivedGbp": 0.0,
+      "affordableHousingUnits": 0,
+      "unmatchedTransactionCount": 308,
+      "purposesBreakdown": {
+        "community-facilities": 2209.0,
+        "open-space-and-leisure": 35728.0,
+        "other": 1577.0
+      },
+      "totalRecordedAmountGbp": 39514.0
+    },
+    "totalRecordedAmountGbp": 39514.0,
+    "attribution": "Contains public sector information licensed under the Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Price Paid Data: Contains HM Land Registry data (c) Crown copyright and database right 2026."
+  },
+  {
+    "mode": "s106_bulk",
+    "queryRef": "DOV-18-00888-da",
+    "latitude": null,
+    "longitude": null,
+    "radiusMetres": null,
+    "localAuthority": "Dover District Council",
+    "organisationEntity": 111,
+    "riskScore": null,
+    "riskTier": null,
+    "riskDrivers": [],
+    "riskFlags": null,
+    "layerCounts": {
+      "contributions": 2,
+      "transactions": 0
+    },
+    "listedBuildings": [],
+    "conservationAreas": [],
+    "article4Directions": [],
+    "treePreservationOrders": [],
+    "floodRiskZones": [],
+    "brownfieldMatches": [],
+    "pricePaidSummary": null,
+    "pricePaidComps": [],
+    "agreement": {
+      "entity": 4600614,
+      "reference": "DOV-18-00888-da",
+      "planningApplication": "DOV-18-00888",
+      "agreementType": "section-106",
+      "startDate": "2019-07-22",
+      "entryDate": "2020-08-15",
+      "documentUrl": "https://publicaccess.dover.gov.uk/online-applications/applicationDetails.do?activeTab=documents&keyVal=ZZZZQ4FZMS603"
+    },
+    "contributions": [
+      {
+        "reference": "DOV-18-00888-da-con-1",
+        "purpose": "education",
+        "units": null,
+        "amountGbp": 46536.0,
+        "entryDate": "2020-08-15"
+      },
+      {
+        "reference": "DOV-18-00888-da-con-2",
+        "purpose": "community-facilities",
+        "units": null,
+        "amountGbp": 672.0,
+        "entryDate": "2020-08-15"
+      }
+    ],
+    "transactions": [],
+    "financialSummary": {
+      "agreedAmountGbp": 47208.0,
+      "securedGbp": 0.0,
+      "receivedGbp": 0.0,
+      "allocatedGbp": 0.0,
+      "spentGbp": 0.0,
+      "transferredGbp": 0.0,
+      "returnedGbp": 0.0,
+      "outstandingGbp": 47208.0,
+      "unspentReceivedGbp": 0.0,
+      "affordableHousingUnits": 0,
+      "unmatchedTransactionCount": 308,
+      "purposesBreakdown": {
+        "education": 46536.0,
+        "community-facilities": 672.0
+      },
+      "totalRecordedAmountGbp": 47208.0
+    },
+    "totalRecordedAmountGbp": 47208.0,
+    "attribution": "Contains public sector information licensed under the Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Price Paid Data: Contains HM Land Registry data (c) Crown copyright and database right 2026."
+  }
+]

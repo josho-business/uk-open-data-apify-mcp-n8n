@@ -1,0 +1,111 @@
+{
+  "name": "London Planning Datahub Weekly CIL-Liable Leads",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0 6 * * 1"
+            }
+          ]
+        }
+      },
+      "id": "trigger-london-planning-datahub-leads",
+      "name": "Schedule Trigger",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        240,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/joshopro~london-planning-datahub-leads/run-sync-get-dataset-items",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "token",
+              "value": "={{ $env.APIFY_TOKEN }}"
+            }
+          ]
+        },
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"boroughs\": [\n    \"Greenwich\",\n    \"Tower Hamlets\",\n    \"Hackney\"\n  ],\n  \"cilLiabilityOnly\": true,\n  \"dateField\": \"last_updated\",\n  \"clampFutureDates\": true,\n  \"sortBy\": \"last_updated\",\n  \"sortOrder\": \"desc\",\n  \"withConstraints\": false,\n  \"maxItems\": 25\n}",
+        "options": {
+          "timeout": 120000
+        }
+      },
+      "id": "apify-london-planning-datahub-leads",
+      "name": "Run london-planning-datahub-leads",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        480,
+        300
+      ],
+      "notes": "Pulls major CIL-liable Greater London planning applications with unit counts, appeals, and commencement dates."
+    },
+    {
+      "parameters": {
+        "jsCode": "const items = $input.all().map(i => i.json);\nreturn items.map(row => ({ json: row }));"
+      },
+      "id": "normalize-london-planning-datahub-leads",
+      "name": "Pass Rows Downstream",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        720,
+        300
+      ],
+      "notes": "Connect this node to Google Sheets, HubSpot, Airtable, Clay, or Slack."
+    }
+  ],
+  "connections": {
+    "Schedule Trigger": {
+      "main": [
+        [
+          {
+            "node": "Run london-planning-datahub-leads",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Run london-planning-datahub-leads": {
+      "main": [
+        [
+          {
+            "node": "Pass Rows Downstream",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": false,
+    "apifyStoreUrl": "https://apify.com/joshopro/london-planning-datahub-leads",
+    "attribution": "OGL v3.0 UK public sector data"
+  }
+}

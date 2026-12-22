@@ -1,0 +1,227 @@
+[
+  {
+    "id": "gf1lGygfwMpEGt2k3",
+    "name": "uk-contracts-finder-it-tenders",
+    "actorSlug": "uk-public-tenders-intelligence",
+    "title": "UK Contracts Finder & Find a Tender IT Feed",
+    "isPublic": true,
+    "action": "created",
+    "publicUrl": "https://apify.com/joshopro/uk-public-tenders-intelligence/uk-contracts-finder-it-tenders",
+    "consoleUrl": "https://console.apify.com/actors/tasks/gf1lGygfwMpEGt2k3",
+    "publicConfig": {
+      "publishedAt": "2026-12-22T14:58:59.845Z",
+      "seoTitle": "UK Contracts Finder & Find a Tender IT Feed",
+      "seoDescription": "Stream UK IT & software tenders from Find a Tender, Contracts Finder, and Public Contracts Scotland OCDS APIs with CPV labels.",
+      "inputSchemaFields": [
+        "portals",
+        "noticeTypes",
+        "cpvPrefixes",
+        "maxItemsPerPortal",
+        "maxResults"
+      ],
+      "datasetView": "overview"
+    }
+  },
+  {
+    "id": "5AKcttfjr8kuW515q",
+    "name": "uk-expiring-public-contracts",
+    "actorSlug": "uk-public-tenders-intelligence",
+    "title": "UK Expiring Public Contracts & Renewals",
+    "isPublic": true,
+    "action": "created",
+    "publicUrl": "https://apify.com/joshopro/uk-public-tenders-intelligence/uk-expiring-public-contracts",
+    "consoleUrl": "https://console.apify.com/actors/tasks/5AKcttfjr8kuW515q",
+    "publicConfig": {
+      "publishedAt": "2026-12-22T14:59:00.981Z",
+      "seoTitle": "UK Expiring Public Contracts & Renewals",
+      "seoDescription": "Track expiring UK public contracts across Find a Tender, Contracts Finder, and Scotland PCS with 6-month renewal urgency signals.",
+      "inputSchemaFields": [
+        "portals",
+        "expiringOnly",
+        "expiryWindowMonths",
+        "maxResults"
+      ],
+      "datasetView": "overview"
+    }
+  },
+  {
+    "id": "CAVUANRbnbbTMDP6q",
+    "name": "uk-land-registry-postcode-comps",
+    "actorSlug": "uk-land-registry-price-paid-comps",
+    "title": "HM Land Registry Postcode Valuation Comps",
+    "isPublic": true,
+    "action": "created",
+    "publicUrl": "https://apify.com/joshopro/uk-land-registry-price-paid-comps/uk-land-registry-postcode-comps",
+    "consoleUrl": "https://console.apify.com/actors/tasks/CAVUANRbnbbTMDP6q",
+    "publicConfig": {
+      "publishedAt": "2026-12-22T14:59:02.165Z",
+      "seoTitle": "HM Land Registry Postcode Valuation Comps",
+      "seoDescription": "Get HM Land Registry Price Paid postcode comps, quartiles, and mix-shift-checked growth with automatic S3 CSV fallback (OGL v3.0).",
+      "inputSchemaFields": [
+        "mode",
+        "postcodes",
+        "dataSource",
+        "standardSalesOnly",
+        "maxResults"
+      ],
+      "datasetView": "overview"
+    }
+  },
+  {
+    "id": "yjbL2RkK0ql2AxqaQ",
+    "name": "uk-land-registry-town-sales",
+    "actorSlug": "uk-land-registry-price-paid-comps",
+    "title": "HM Land Registry Town Sold Prices Feed",
+    "isPublic": true,
+    "action": "created",
+    "publicUrl": "https://apify.com/joshopro/uk-land-registry-price-paid-comps/uk-land-registry-town-sales",
+    "consoleUrl": "https://console.apify.com/actors/tasks/yjbL2RkK0ql2AxqaQ",
+    "publicConfig": {
+      "publishedAt": "2026-12-22T14:59:03.422Z",
+      "seoTitle": "HM Land Registry Town Sold Prices Feed",
+      "seoDescription": "Pull rolling England & Wales town sold prices from HM Land Registry Price Paid Data (OGL v3.0), filtered to standard Category A sales.",
+      "inputSchemaFields": [
+        "mode",
+        "towns",
+        "dataSource",
+        "s3LookbackYears",
+        "maxResults"
+      ],
+      "datasetView": "overview"
+    }
+  },
+  {
+    "id": "nh1GzbTdtpxMYnktd",
+    "name": "uk-planning-site-risk-check",
+    "actorSlug": "uk-planning-constraints-s106",
+    "title": "UK Planning Constraints & Site Risk Check",
+    "isPublic": true,
+    "action": "created",
+    "publicUrl": "https://apify.com/joshopro/uk-planning-constraints-s106/uk-planning-site-risk-check",
+    "consoleUrl": "https://console.apify.com/actors/tasks/nh1GzbTdtpxMYnktd",
+    "publicConfig": {
+      "publishedAt": "2026-12-22T14:59:04.607Z",
+      "seoTitle": "UK Planning Constraints & Site Risk Check",
+      "seoDescription": "Run UK postcode planning risk checks across listed, conservation, flood, TPO, and brownfield layers plus Land Registry comps.",
+      "inputSchemaFields": [
+        "mode",
+        "postcodes",
+        "radiusMetres",
+        "includeLandRegistryComps",
+        "maxResults"
+      ],
+      "datasetView": "overview"
+    }
+  },
+  {
+    "id": "YUrLopYyMAm4l98m7",
+    "name": "uk-section-106-agreements-bulk",
+    "actorSlug": "uk-planning-constraints-s106",
+    "title": "UK Section 106 Agreements & Contributions",
+    "isPublic": true,
+    "action": "created",
+    "publicUrl": "https://apify.com/joshopro/uk-planning-constraints-s106/uk-section-106-agreements-bulk",
+    "consoleUrl": "https://console.apify.com/actors/tasks/YUrLopYyMAm4l98m7",
+    "publicConfig": {
+      "publishedAt": "2026-12-22T14:59:05.775Z",
+      "seoTitle": "UK Section 106 Agreements & Contributions",
+      "seoDescription": "Extract Section 106 developer agreements and pledged contribution totals by UK council from planning.data.gov.uk (OGL v3.0).",
+      "inputSchemaFields": [
+        "mode",
+        "localAuthorityNames",
+        "minAgreementAmountGbp",
+        "maxResults"
+      ],
+      "datasetView": "overview"
+    }
+  },
+  {
+    "id": "EzUVNd8AFQheUaNJB",
+    "name": "london-cil-liable-planning-leads",
+    "actorSlug": "london-planning-datahub-leads",
+    "title": "London CIL-Liable Planning Leads (GLA)",
+    "isPublic": true,
+    "action": "created",
+    "publicUrl": "https://apify.com/joshopro/london-planning-datahub-leads/london-cil-liable-planning-leads",
+    "consoleUrl": "https://console.apify.com/actors/tasks/EzUVNd8AFQheUaNJB",
+    "publicConfig": {
+      "publishedAt": "2026-12-22T14:59:07.062Z",
+      "seoTitle": "London CIL-Liable Planning Leads (GLA)",
+      "seoDescription": "Pull CIL-liable Greater London planning applications with proposed units and borough filters from the GLA Planning London Datahub.",
+      "inputSchemaFields": [
+        "boroughs",
+        "cilLiabilityOnly",
+        "clampFutureDates",
+        "maxItems"
+      ],
+      "datasetView": "overview"
+    }
+  },
+  {
+    "id": "08cWbncReJDwBfAy2",
+    "name": "london-planning-appeals-tracker",
+    "actorSlug": "london-planning-datahub-leads",
+    "title": "London Planning Appeals & Decisions Feed",
+    "isPublic": true,
+    "action": "created",
+    "publicUrl": "https://apify.com/joshopro/london-planning-datahub-leads/london-planning-appeals-tracker",
+    "consoleUrl": "https://console.apify.com/actors/tasks/08cWbncReJDwBfAy2",
+    "publicConfig": {
+      "publishedAt": "2026-12-22T14:59:08.351Z",
+      "seoTitle": "London Planning Appeals & Decisions Feed",
+      "seoDescription": "Monitor London planning appeals by borough with appeal decisions and dates from the GLA Planning London Datahub (OGL v3.0).",
+      "inputSchemaFields": [
+        "boroughs",
+        "appealsOnly",
+        "clampFutureDates",
+        "maxItems"
+      ],
+      "datasetView": "overview"
+    }
+  },
+  {
+    "id": "UjLeJ0cQvBkR7Hyai",
+    "name": "uk-food-hygiene-0-2-star-leads",
+    "actorSlug": "uk-food-hygiene-failure-leads",
+    "title": "UK 0-2 Star Food Hygiene Failure Leads",
+    "isPublic": true,
+    "action": "created",
+    "publicUrl": "https://apify.com/joshopro/uk-food-hygiene-failure-leads/uk-food-hygiene-0-2-star-leads",
+    "consoleUrl": "https://console.apify.com/actors/tasks/UjLeJ0cQvBkR7Hyai",
+    "publicConfig": {
+      "publishedAt": "2026-12-22T14:59:09.616Z",
+      "seoTitle": "UK 0-2 Star Food Hygiene Failure Leads",
+      "seoDescription": "Export lowest-first 0-2 star FSA FHRS food hygiene failure leads by UK council for TR19, pest control, and compliance outreach.",
+      "inputSchemaFields": [
+        "localAuthorityNames",
+        "maxRating",
+        "maxPerAuthority",
+        "maxResults"
+      ],
+      "datasetView": "overview"
+    }
+  },
+  {
+    "id": "80LVUUfb9iws26P7z",
+    "name": "uk-food-hygiene-subscore-alerts",
+    "actorSlug": "uk-food-hygiene-failure-leads",
+    "title": "FSA Food Hygiene Poor Sub-Score Alerts",
+    "isPublic": true,
+    "action": "created",
+    "publicUrl": "https://apify.com/joshopro/uk-food-hygiene-failure-leads/uk-food-hygiene-subscore-alerts",
+    "consoleUrl": "https://console.apify.com/actors/tasks/80LVUUfb9iws26P7z",
+    "publicConfig": {
+      "publishedAt": "2026-12-22T14:59:10.813Z",
+      "seoTitle": "FSA Food Hygiene Poor Sub-Score Alerts",
+      "seoDescription": "Find UK food venues with severe FSA FHRS hygiene, structural, or management sub-scores (>=15) across England, Wales, and Scotland.",
+      "inputSchemaFields": [
+        "localAuthorityNames",
+        "maxRating",
+        "minPoorSubScore",
+        "includeScotlandFhis",
+        "maxResults"
+      ],
+      "datasetView": "overview"
+    }
+  }
+]

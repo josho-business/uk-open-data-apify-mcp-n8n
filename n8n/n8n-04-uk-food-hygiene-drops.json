@@ -1,0 +1,111 @@
+{
+  "name": "UK Food Hygiene Weekly 0-2 Star & Rating-Drop Alerts",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0 8 * * 1"
+            }
+          ]
+        }
+      },
+      "id": "trigger-uk-food-hygiene-failure-leads",
+      "name": "Schedule Trigger",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        240,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/joshopro~uk-food-hygiene-failure-leads/run-sync-get-dataset-items",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "token",
+              "value": "={{ $env.APIFY_TOKEN }}"
+            }
+          ]
+        },
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"localAuthorityNames\": [\n    \"Bristol\",\n    \"Birmingham\"\n  ],\n  \"maxRating\": 2,\n  \"includeScotlandFhis\": true,\n  \"ratingDropsOnly\": true,\n  \"maxPerAuthority\": 25,\n  \"maxResults\": 25\n}",
+        "options": {
+          "timeout": 120000
+        }
+      },
+      "id": "apify-uk-food-hygiene-failure-leads",
+      "name": "Run uk-food-hygiene-failure-leads",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        480,
+        300
+      ],
+      "notes": "Run once with seedBaseline:true first (free passing records), then leave ratingDropsOnly:true weekly."
+    },
+    {
+      "parameters": {
+        "jsCode": "const items = $input.all().map(i => i.json);\nreturn items.map(row => ({ json: row }));"
+      },
+      "id": "normalize-uk-food-hygiene-failure-leads",
+      "name": "Pass Rows Downstream",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        720,
+        300
+      ],
+      "notes": "Connect this node to Google Sheets, HubSpot, Airtable, Clay, or Slack."
+    }
+  ],
+  "connections": {
+    "Schedule Trigger": {
+      "main": [
+        [
+          {
+            "node": "Run uk-food-hygiene-failure-leads",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Run uk-food-hygiene-failure-leads": {
+      "main": [
+        [
+          {
+            "node": "Pass Rows Downstream",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": false,
+    "apifyStoreUrl": "https://apify.com/joshopro/uk-food-hygiene-failure-leads",
+    "attribution": "OGL v3.0 UK public sector data"
+  }
+}

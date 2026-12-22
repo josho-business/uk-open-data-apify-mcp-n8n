@@ -2,9 +2,10 @@
 
 Replace `YOUR_APIFY_TOKEN` with your Apify API token. Every Actor runs Pay-Per-Event with zero upstream API keys required.
 
-## 1. Apify MCP Server (Claude Desktop / Cursor / Windsurf)
+## 1. Apify MCP Server (Cursor / Windsurf / Claude Desktop)
 
-Use `mcp/apify-mcp-config.json`:
+- **Cursor / Windsurf / VS Code (HTTP streaming):** use `mcp/apify-mcp-config.json` (replaces `YOUR_APIFY_TOKEN`).
+- **Claude Desktop (local stdio bridge):** use `mcp/claude-desktop-config.json` (`npx -y mcp-remote`, token in `env.AUTH_HEADER`).
 
 ```json
 {
@@ -94,10 +95,10 @@ console.log(items);
 
 ## 5. n8n Workflow Imports (`n8n/*.json`)
 
-Import any file from `n8n/` in your n8n UI (**Workflows -> Import from File**), set the `APIFY_TOKEN` environment variable (or paste into the `token` query parameter), and attach Google Sheets, Airtable, HubSpot, Clay, or Slack after the `Pass Rows Downstream` node.
+Import any file from `n8n/` in your n8n UI (**Workflows -> Import from File**), open the HTTP Request node, attach a **Bearer Auth** credential containing your Apify API token (avoids `$env` restrictions on n8n Cloud / hardened self-hosted instances), and attach Google Sheets, Airtable, HubSpot, Clay, or Slack after the `Pass Rows Downstream` node.
 
 - `n8n/n8n-01-uk-planning-s106.json` (Mondays 08:00 UTC)
 - `n8n/n8n-02-uk-public-tenders.json` (Weekdays 07:00 UTC, persistent delta cursor)
 - `n8n/n8n-03-london-planning-cil.json` (Mondays 06:00 UTC)
-- `n8n/n8n-04-uk-food-hygiene-drops.json` (Mondays 08:00 UTC; run once with `seedBaseline: true` first)
-- `n8n/n8n-05-uk-land-registry-comps.json` (2nd of month 06:00 UTC)
+- `n8n/n8n-04-uk-food-hygiene-drops.json` (Mondays 08:00 UTC; for a quiet Run 1 seed set **both** `seedBaseline: true` and `ratingDropsOnly: true`; default cap 500 passing venues/council)
+- `n8n/n8n-05-uk-land-registry-comps.json` (2nd of month 06:00 UTC; 300s sync timeout)

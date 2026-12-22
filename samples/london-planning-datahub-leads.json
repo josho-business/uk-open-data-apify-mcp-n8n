@@ -18,7 +18,8 @@
     "decisionDate": null,
     "validDate": "03/12/2026",
     "lapsedDate": null,
-    "lastUpdated": "2026-12-20T23:03:30.908Z",
+    "lastUpdated": "2026-12-21T23:03:34.223Z",
+    "hasFutureDateAnomaly": false,
     "cilLiability": true,
     "proposedUnits": 378,
     "existingUnits": 9,
@@ -34,12 +35,7 @@
     "latitude": 51.481768,
     "longitude": -0.017661,
     "urlPlanningApp": "https://planning.royalgreenwich.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=_GRNW_DCAPR_130704&activeTab=summary",
-    "constraintOverlay": {
-      "listedBuildings": 0,
-      "conservationAreas": 0,
-      "article4Directions": 2,
-      "floodRiskZones": 2
-    },
+    "constraintOverlay": null,
     "attribution": "Contains public sector information from the Planning London Datahub, licensed under the Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/)."
   },
   {
@@ -61,7 +57,8 @@
     "decisionDate": null,
     "validDate": "27/11/2026",
     "lapsedDate": null,
-    "lastUpdated": "2026-12-20T23:03:30.539Z",
+    "lastUpdated": "2026-12-21T23:03:33.839Z",
+    "hasFutureDateAnomaly": false,
     "cilLiability": true,
     "proposedUnits": 1,
     "existingUnits": 0,
@@ -77,12 +74,7 @@
     "latitude": 51.48034,
     "longitude": 0.069654,
     "urlPlanningApp": "https://planning.royalgreenwich.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=_GRNW_DCAPR_130622&activeTab=summary",
-    "constraintOverlay": {
-      "listedBuildings": 0,
-      "conservationAreas": 0,
-      "article4Directions": 0,
-      "floodRiskZones": 0
-    },
+    "constraintOverlay": null,
     "attribution": "Contains public sector information from the Planning London Datahub, licensed under the Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/)."
   }
 ]

@@ -1,6 +1,7 @@
 # Apify MCP Server Config (5 UK OGL v3.0 Open Data Tools)
 
-Paste `apify-mcp-config.json` into Claude Desktop, Cursor, Windsurf, or any MCP client supporting HTTP streaming with Bearer auth (replace `YOUR_APIFY_TOKEN` with your Apify personal API token).
+- **Cursor / Windsurf / VS Code / HTTP MCP clients:** paste `apify-mcp-config.json` (replace `YOUR_APIFY_TOKEN` with your Apify personal API token).
+- **Claude Desktop:** paste `claude-desktop-config.json` into `claude_desktop_config.json` (uses `npx -y mcp-remote` because Claude Desktop expects stdio commands rather than direct `url` + `headers` entries). Keep no space around the colon in `--header "Authorization:${AUTH_HEADER}"`.
 
 ## Endpoint
 

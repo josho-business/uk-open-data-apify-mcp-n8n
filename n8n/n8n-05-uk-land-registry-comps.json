@@ -25,15 +25,6 @@
       "parameters": {
         "method": "POST",
         "url": "https://api.apify.com/v2/acts/joshopro~uk-land-registry-price-paid-comps/run-sync-get-dataset-items",
-        "sendQuery": true,
-        "queryParameters": {
-          "parameters": [
-            {
-              "name": "token",
-              "value": "={{ $env.APIFY_TOKEN }}"
-            }
-          ]
-        },
         "sendHeaders": true,
         "headerParameters": {
           "parameters": [
@@ -47,8 +38,10 @@
         "specifyBody": "json",
         "jsonBody": "{\n  \"mode\": \"postcode_batch\",\n  \"postcodes\": [\n    \"BS8 3HG\",\n    \"BA1 2LR\"\n  ],\n  \"standardSalesOnly\": true,\n  \"includeTransactions\": true,\n  \"dataSource\": \"auto\",\n  \"s3LookbackYears\": 5,\n  \"maxTransactionsPerQuery\": 50,\n  \"maxResults\": 25\n}",
         "options": {
-          "timeout": 120000
-        }
+          "timeout": 300000
+        },
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpBearerAuth"
       },
       "id": "apify-uk-land-registry-price-paid-comps",
       "name": "Run uk-land-registry-price-paid-comps",
@@ -73,6 +66,21 @@
         300
       ],
       "notes": "Connect this node to Google Sheets, HubSpot, Airtable, Clay, or Slack."
+    },
+    {
+      "parameters": {
+        "content": "## Setup (1 minute)\n1. Open the HTTP Request node.\n2. Under **Credential for Bearer Auth**, create a credential with your Apify API token.\n3. Never pass tokens in URL query strings or rely on `$env` (blocked on n8n Cloud / hardened instances).\n\nTimeout is set to 300s to cover multi-year HM Land Registry public S3 CSV streaming on cloud IPs.",
+        "height": 220,
+        "width": 380
+      },
+      "id": "note-n8n-05-uk-land-registry-comps",
+      "name": "Setup Note",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        220,
+        40
+      ]
     }
   ],
   "connections": {

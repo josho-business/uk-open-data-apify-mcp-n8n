@@ -25,15 +25,6 @@
       "parameters": {
         "method": "POST",
         "url": "https://api.apify.com/v2/acts/joshopro~uk-food-hygiene-failure-leads/run-sync-get-dataset-items",
-        "sendQuery": true,
-        "queryParameters": {
-          "parameters": [
-            {
-              "name": "token",
-              "value": "={{ $env.APIFY_TOKEN }}"
-            }
-          ]
-        },
         "sendHeaders": true,
         "headerParameters": {
           "parameters": [
@@ -47,8 +38,10 @@
         "specifyBody": "json",
         "jsonBody": "{\n  \"localAuthorityNames\": [\n    \"Bristol\",\n    \"Birmingham\"\n  ],\n  \"maxRating\": 2,\n  \"includeScotlandFhis\": true,\n  \"ratingDropsOnly\": true,\n  \"maxPerAuthority\": 25,\n  \"maxResults\": 25\n}",
         "options": {
-          "timeout": 120000
-        }
+          "timeout": 300000
+        },
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpBearerAuth"
       },
       "id": "apify-uk-food-hygiene-failure-leads",
       "name": "Run uk-food-hygiene-failure-leads",
@@ -73,6 +66,21 @@
         300
       ],
       "notes": "Connect this node to Google Sheets, HubSpot, Airtable, Clay, or Slack."
+    },
+    {
+      "parameters": {
+        "content": "## Setup (1 minute)\n1. Open the HTTP Request node.\n2. Under **Credential for Bearer Auth**, create a credential with your Apify API token.\n3. Never pass tokens in URL query strings or rely on `$env` (blocked on n8n Cloud / hardened instances).\n\nFirst run tip: set BOTH seedBaseline:true AND ratingDropsOnly:true for a quiet baseline seed (default cap: 500 passing venues per council). Then turn seedBaseline off for weekly drop alerts.",
+        "height": 220,
+        "width": 380
+      },
+      "id": "note-n8n-04-uk-food-hygiene-drops",
+      "name": "Setup Note",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        220,
+        40
+      ]
     }
   ],
   "connections": {

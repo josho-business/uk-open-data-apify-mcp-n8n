@@ -1,7 +1,97 @@
 [
   {
-    "ocid": "ocds-h6vhtk-07d777",
-    "noticeId": "120714-2026",
+    "ocid": "ocds-b5fd17-00b17e3e-b132-4789-8e1d-30bf2e53cd4b",
+    "noticeId": "2d7c5ee5-7c5e-4486-b6c3-962fa4c4b987-925479",
+    "portal": "cf",
+    "portals": [
+      "cf"
+    ],
+    "tags": [
+      "award"
+    ],
+    "title": "PS26202 - Incident Roaming ISF Project Funding",
+    "description": "***** THIS IS AN AWARD NOTICE, NOT A CALL FOR COMPETITION *****\r\n\r\nThis procurement is concluded following a mini competition under the GCA RM6309 Management Consultancy Framework.\r\n\r\nBrief Description of the Requirement:\r\n\r\nThe Department for Digital, Culture, Media and Sport (DCMS) is procuring the services of a contractor to carry out Incident Roaming ISF Project Funding consultancy services.",
+    "buyerName": "DSIT",
+    "buyerId": "GB-CFS-336735",
+    "supplierNames": [
+      "ACTICA CONSULTING LIMITED"
+    ],
+    "valueAmount": 109550,
+    "valueGbp": 109550,
+    "currency": "GBP",
+    "valueSource": "award",
+    "cpvCodes": [
+      "79410000"
+    ],
+    "cpvDivisionLabels": [
+      "Business, Legal & Consulting Services"
+    ],
+    "procurementMethod": "selective",
+    "publishedDate": "2026-12-22T15:15:27Z",
+    "deadlineDate": "2026-12-09T12:00:00Z",
+    "awardDate": "2026-12-15T00:00:00Z",
+    "contractEndDate": "2027-03-31T23:59:59+01:00",
+    "isExpiringSoon": true,
+    "daysUntilExpiry": 99,
+    "renewalUrgency": "pipeline_180d",
+    "sourceUrl": "https://www.contractsfinder.service.gov.uk/Notice/2d7c5ee5-7c5e-4486-b6c3-962fa4c4b987",
+    "documentUrls": [],
+    "attribution": "Contains public sector information licensed under the Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/)."
+  },
+  {
+    "ocid": "ocds-r6ebe6-0000851648",
+    "noticeId": "rls-7-DEC571273",
+    "portal": "pcs",
+    "portals": [
+      "pcs"
+    ],
+    "tags": [
+      "tender"
+    ],
+    "title": "Managed ICT Service Partner",
+    "description": "A Managed ICT Service Partner for approximately 120 users within Lothian Pension Fund",
+    "buyerName": "The City of Edinburgh Council",
+    "buyerId": "org-13",
+    "supplierNames": [],
+    "valueAmount": null,
+    "valueGbp": null,
+    "currency": null,
+    "valueSource": null,
+    "cpvCodes": [
+      "48000000",
+      "64200000",
+      "72267000",
+      "72300000",
+      "72500000",
+      "72510000",
+      "72514000",
+      "72591000",
+      "72611000",
+      "72700000",
+      "72710000"
+    ],
+    "cpvDivisionLabels": [
+      "Software & Information Systems",
+      "Postal & Telecommunications Services",
+      "IT Services"
+    ],
+    "procurementMethod": "selective",
+    "publishedDate": "2026-12-18T00:00:00Z",
+    "deadlineDate": "2027-01-27T15:00:00Z",
+    "awardDate": null,
+    "contractEndDate": null,
+    "isExpiringSoon": false,
+    "daysUntilExpiry": null,
+    "renewalUrgency": "unknown",
+    "sourceUrl": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC571273",
+    "documentUrls": [
+      "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC571273"
+    ],
+    "attribution": "Contains public sector information licensed under the Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/)."
+  },
+  {
+    "ocid": "ocds-h6vhtk-07d939",
+    "noticeId": "121535-2026",
     "portal": "fts",
     "portals": [
       "fts"
@@ -10,12 +100,12 @@
       "award",
       "contract"
     ],
-    "title": "Manor Green College Drainage Upgrade 2026",
-    "description": "The Manor Green College Drainage Upgrade 2026.",
-    "buyerName": "West Sussex County Council",
-    "buyerId": "GB-PPON-PXJW-5627-QRQR",
+    "title": "24 & 25 Westgate Street - Fire upgrade works",
+    "description": "Provision of Fire Upgrade Works to 24 & 25 Westgate Street",
+    "buyerName": "Bath & North East Somerset Council",
+    "buyerId": "GB-PPON-PLVH-3287-JWJV",
     "supplierNames": [
-      "EMPIRE ENVIRONMENTAL SERVICES LTD"
+      "N K S CONTRACTS LIMITED"
     ],
     "valueAmount": null,
     "valueGbp": null,
@@ -24,20 +114,20 @@
     "cpvCodes": [],
     "cpvDivisionLabels": [],
     "procurementMethod": "direct",
-    "publishedDate": "2026-12-21T10:01:52Z",
+    "publishedDate": "2026-12-22T15:14:51Z",
     "deadlineDate": null,
     "awardDate": null,
-    "contractEndDate": "2027-03-01T23:59:59Z",
+    "contractEndDate": "2027-02-26T23:59:59Z",
     "isExpiringSoon": true,
-    "daysUntilExpiry": 70,
+    "daysUntilExpiry": 66,
     "renewalUrgency": "urgent_90d",
-    "sourceUrl": "https://www.find-tender.service.gov.uk/Notice/120714-2026",
+    "sourceUrl": "https://www.find-tender.service.gov.uk/Notice/121535-2026",
     "documentUrls": [],
     "attribution": "Contains public sector information licensed under the Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/)."
   },
   {
-    "ocid": "ocds-h6vhtk-06811a",
-    "noticeId": "120713-2026",
+    "ocid": "ocds-h6vhtk-077fbe",
+    "noticeId": "121533-2026",
     "portal": "fts",
     "portals": [
       "fts"
@@ -46,70 +136,34 @@
       "award",
       "contract"
     ],
-    "title": "Prif Waith CFG Prestatyn | Prestatyn LUF Project Main Works",
-    "description": "Tendr y Prif Weithiau ar gyfer Prosiect Cronfa Ffyniant Gyffredin Prestatyn. Main Works tender for the Prestatyn Levelling Up Fund Project.",
-    "buyerName": "Denbighshire County Council",
-    "buyerId": "GB-PPON-PTPG-8659-JMCD",
+    "title": "LCC - New Cattle Shed",
+    "description": "The works which are being procured as part of this Procurement are for a new cattle shed at Brand End Farm, Timms Drove, Swineshead, Boston, PE20 3PQ. The works will be to undertake a new build cattle shed measuring 24 x 12 metres. Lincolnshire County Council owns a number of farms throughout the County and have a schedule of works planned to undertake improvements to the holdings. This project is part of that improvement strategy and is for a new agricultural building.",
+    "buyerName": "Lincolnshire County Council",
+    "buyerId": "GB-PPON-PGRB-3736-CHZN",
     "supplierNames": [
-      "OBR Construction Ltd"
+      "TIMMINS ENGINEERING AND CONSTRUCTION LIMITED"
     ],
-    "valueAmount": 1249681.14,
-    "valueGbp": 1249681.14,
-    "currency": "GBP",
-    "valueSource": "award",
+    "valueAmount": null,
+    "valueGbp": null,
+    "currency": null,
+    "valueSource": null,
     "cpvCodes": [],
     "cpvDivisionLabels": [],
-    "procurementMethod": "open",
-    "publishedDate": "2026-12-21T10:00:57Z",
+    "procurementMethod": "limited",
+    "publishedDate": "2026-12-22T15:14:28Z",
     "deadlineDate": null,
-    "awardDate": "2026-12-18T00:00:00+00:00",
-    "contractEndDate": "2027-11-19T23:59:59+00:00",
-    "isExpiringSoon": false,
-    "daysUntilExpiry": 333,
-    "renewalUrgency": "watchlist_365d",
-    "sourceUrl": "https://www.find-tender.service.gov.uk/Notice/120713-2026",
-    "documentUrls": [],
-    "attribution": "Contains public sector information licensed under the Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/)."
-  },
-  {
-    "ocid": "ocds-h6vhtk-07ce12",
-    "noticeId": "120710-2026",
-    "portal": "fts",
-    "portals": [
-      "fts"
-    ],
-    "tags": [
-      "award",
-      "contract"
-    ],
-    "title": "Provision of Removal Services - Putteridge Bury Relocation/Clearance",
-    "description": "Provision of Removal Services - Putteridge Bury Relocation/Clearance-UoB",
-    "buyerName": "University of Bedfordshire",
-    "buyerId": "GB-UKPRN-10007152",
-    "supplierNames": [
-      "Stephens Removals"
-    ],
-    "valueAmount": 62500.0,
-    "valueGbp": 62500.0,
-    "currency": "GBP",
-    "valueSource": "award",
-    "cpvCodes": [],
-    "cpvDivisionLabels": [],
-    "procurementMethod": "direct",
-    "publishedDate": "2026-12-21T09:58:32Z",
-    "deadlineDate": null,
-    "awardDate": "2026-12-09T00:00:00Z",
-    "contractEndDate": "2026-12-31T23:59:59Z",
+    "awardDate": null,
+    "contractEndDate": "2027-04-20T23:59:59+01:00",
     "isExpiringSoon": true,
-    "daysUntilExpiry": 10,
-    "renewalUrgency": "urgent_90d",
-    "sourceUrl": "https://www.find-tender.service.gov.uk/Notice/120710-2026",
+    "daysUntilExpiry": 119,
+    "renewalUrgency": "pipeline_180d",
+    "sourceUrl": "https://www.find-tender.service.gov.uk/Notice/121533-2026",
     "documentUrls": [],
     "attribution": "Contains public sector information licensed under the Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/)."
   },
   {
-    "ocid": "ocds-h6vhtk-06d437",
-    "noticeId": "120709-2026",
+    "ocid": "ocds-h6vhtk-07d936",
+    "noticeId": "121527-2026",
     "portal": "fts",
     "portals": [
       "fts"
@@ -118,12 +172,12 @@
       "award",
       "contract"
     ],
-    "title": "School Catering Contract at The Coopers Company and Coborn School",
-    "description": "The provision of a school catering service for a large secondary school and 6th form\nDuring the life of this contract, the school is undertaking a major rebuild. This will result in the catering facilities moving between permanent and temporary accommodation, to fit in with the redevelopment programme.",
-    "buyerName": "THE COOPERS' COMPANY AND COBORN SCHOOL",
-    "buyerId": "GB-COH-07547060",
+    "title": "Evaluation of the CAIS work undertaken during 2025/26.",
+    "description": "Evaluation of the CAIS work undertaken during 2025/26.  To be enable CAIS Phase 2 focus on consolidating learning from the work delivered to date and strengthening the evidence base for future Welsh Government activity",
+    "buyerName": "City & County of Swansea",
+    "buyerId": "GB-PPON-PYYD-8699-BJGD",
     "supplierNames": [
-      "TAYLOR SHAW LIMITED"
+      "EARTHSENSE SYSTEMS LIMITED"
     ],
     "valueAmount": null,
     "valueGbp": null,
@@ -132,50 +186,14 @@
     "cpvCodes": [],
     "cpvDivisionLabels": [],
     "procurementMethod": "selective",
-    "publishedDate": "2026-12-21T09:57:39Z",
+    "publishedDate": "2026-12-22T15:09:02Z",
     "deadlineDate": null,
-    "awardDate": "2026-12-21T00:00:00Z",
-    "contractEndDate": "2030-02-11T23:59:59Z",
-    "isExpiringSoon": false,
-    "daysUntilExpiry": 1148,
-    "renewalUrgency": "active_long",
-    "sourceUrl": "https://www.find-tender.service.gov.uk/Notice/120709-2026",
-    "documentUrls": [],
-    "attribution": "Contains public sector information licensed under the Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/)."
-  },
-  {
-    "ocid": "ocds-h6vhtk-078b02",
-    "noticeId": "120708-2026",
-    "portal": "fts",
-    "portals": [
-      "fts"
-    ],
-    "tags": [
-      "award",
-      "contract"
-    ],
-    "title": "Pest Control Services Concession 2027-30 (FH2610191)",
-    "description": "Folkestone and Hythe District Council (FHDC) on behalf of itself and Dover District Council and Thanet District Council wishes to select and appoint a suitable supplier for the provision of pest control services and invites organisations to submit a tender to meet the councils' requirements.\nThis tender will be conducted as a 'special regime contract' in accordance with section 10 (6) (a) of the Procurement Act 2023.\nThis is a joint tender exercise between Folkestone and Hythe District Council, Dover District Council, and Thanet District Council. A single shared supplier will be selected for all three councils, but awarded a separate contract by each council individually.\nThe contract is anticipated to start 4 January 2027 and continue for a period of 3 years (with the option to extend for two further periods of 12 months each i.e. 3+1+1 years).\nThe estimated contract values for the initial 3-year term excluding VAT are £123,000 for Dover District Council, £69,000 for Folkestone and Hythe District Council, and £129,000 for Thanet District Council (total £321,000 excl. VAT).\nThe estimated contract values for the full 5-year term (including allowance for inflation) excluding VAT are £229,600 for Dover District Council, £128,800 for Folkestone and Hythe District Council, and £240,800 for Thanet District Council (total rounded to £600,000 excl. VAT).\nThis notice relates to the award of Thanet District Council's contract only.",
-    "buyerName": "THANET DISTRICT COUNCIL",
-    "buyerId": "GB-PPON-PYDQ-9172-CNVV",
-    "supplierNames": [
-      "Bounty Pest Control"
-    ],
-    "valueAmount": 731673.0,
-    "valueGbp": 731673.0,
-    "currency": "GBP",
-    "valueSource": "award",
-    "cpvCodes": [],
-    "cpvDivisionLabels": [],
-    "procurementMethod": "open",
-    "publishedDate": "2026-12-21T09:56:26Z",
-    "deadlineDate": null,
-    "awardDate": "2026-12-08T00:00:00Z",
-    "contractEndDate": "2030-01-03T23:59:59Z",
-    "isExpiringSoon": false,
-    "daysUntilExpiry": 1109,
-    "renewalUrgency": "active_long",
-    "sourceUrl": "https://www.find-tender.service.gov.uk/Notice/120708-2026",
+    "awardDate": null,
+    "contractEndDate": "2027-03-31T23:59:59+01:00",
+    "isExpiringSoon": true,
+    "daysUntilExpiry": 99,
+    "renewalUrgency": "pipeline_180d",
+    "sourceUrl": "https://www.find-tender.service.gov.uk/Notice/121527-2026",
     "documentUrls": [],
     "attribution": "Contains public sector information licensed under the Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/)."
   }

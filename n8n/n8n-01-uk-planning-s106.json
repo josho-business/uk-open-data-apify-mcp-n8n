@@ -25,15 +25,6 @@
       "parameters": {
         "method": "POST",
         "url": "https://api.apify.com/v2/acts/joshopro~uk-planning-constraints-s106/run-sync-get-dataset-items",
-        "sendQuery": true,
-        "queryParameters": {
-          "parameters": [
-            {
-              "name": "token",
-              "value": "={{ $env.APIFY_TOKEN }}"
-            }
-          ]
-        },
         "sendHeaders": true,
         "headerParameters": {
           "parameters": [
@@ -47,8 +38,10 @@
         "specifyBody": "json",
         "jsonBody": "{\n  \"mode\": \"site_check\",\n  \"postcodes\": [\n    \"BS8 3HG\"\n  ],\n  \"radiusMetres\": 250,\n  \"includeLandRegistryComps\": true,\n  \"pricePaidDataSource\": \"auto\",\n  \"maxFeaturesPerLayer\": 10,\n  \"maxResults\": 10\n}",
         "options": {
-          "timeout": 120000
-        }
+          "timeout": 300000
+        },
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpBearerAuth"
       },
       "id": "apify-uk-planning-constraints-s106",
       "name": "Run uk-planning-constraints-s106",
@@ -73,6 +66,21 @@
         300
       ],
       "notes": "Connect this node to Google Sheets, HubSpot, Airtable, Clay, or Slack."
+    },
+    {
+      "parameters": {
+        "content": "## Setup (1 minute)\n1. Open the HTTP Request node.\n2. Under **Credential for Bearer Auth**, create a credential with your Apify API token.\n3. Never pass tokens in URL query strings or rely on `$env` (blocked on n8n Cloud / hardened instances).",
+        "height": 220,
+        "width": 380
+      },
+      "id": "note-n8n-01-uk-planning-s106",
+      "name": "Setup Note",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        220,
+        40
+      ]
     }
   ],
   "connections": {
